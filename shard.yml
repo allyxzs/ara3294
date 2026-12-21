@@ -1,0 +1,10 @@
+name: ara3294
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Upholstery Quote Builder — builds an honest upholstery quote from materials, bench time and margin (ARA 3294, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3294:
+    main: src/main.cr
